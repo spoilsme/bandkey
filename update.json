@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "platform": "windows",
+  "version": "2.1.0",
+  "versionCode": 2001000,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
+  "sha256": "65804d3b48b52e44b716666a85b0e1fffeaa655801ecbf8e0df35fcac80e053d",
+  "mandatory": false,
+  "releaseNotes": "全新浅色简约界面、无滚动条、KeyGen 图形化、离线激活码。",
+  "publishedAtUnixSeconds": 0,
+  "signature": ""
+}
