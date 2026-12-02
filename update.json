@@ -4,9 +4,9 @@
   "version": "2.1.0",
   "versionCode": 2001000,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
-  "sha256": "0d8fa9f8c311aa0981e02a0c07ccd9e5af1a65765046cec8a8c388fcc330b4a4",
+  "sha256": "10c65bb7d7f71e701c6ebc4a33bbc58cdeac9766c8dbf14593736aac7eefc5bb",
   "mandatory": false,
-  "releaseNotes": "新增内嵌购买页：点「查看购买方式」直接在软件内打开 HTML 购买说明（含收款码、本机识别码一键复制、邮箱指引），不再依赖浏览器或无效链接。",
-  "publishedAtUnixSeconds": 1796196339,
+  "releaseNotes": "修复：点击激活闪退（JsonSerializer 匿名类型在混淆后被裁剪 + 全局异常兜底）、内嵌购买页白屏（改用原生 WPF 内容）、横幅按钮文字不可见、试用按钮缺失、已绑定手机列表空白（改用直接构建卡片）、日志 7 天自动清理。",
+  "publishedAtUnixSeconds": 1796198763,
   "signature": ""
 }
