@@ -4,9 +4,9 @@
   "version": "2.1.0",
   "versionCode": 2001000,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
-  "sha256": "5dea02c04b1828c3bfa0a8b528a9cc848f0d1022c461bbfb0ca92a631f5e0b39",
+  "sha256": "0d8fa9f8c311aa0981e02a0c07ccd9e5af1a65765046cec8a8c388fcc330b4a4",
   "mandatory": false,
-  "releaseNotes": "安全加固：1天试用+到期购买引导+防清除、解锁可靠性诊断、防重放加强、代码混淆与字符串加密、ReadyToRun 本地码、私钥隔离（客户机无私钥/KeyGen，无法伪造激活码）。",
-  "publishedAtUnixSeconds": 1796195268,
+  "releaseNotes": "新增内嵌购买页：点「查看购买方式」直接在软件内打开 HTML 购买说明（含收款码、本机识别码一键复制、邮箱指引），不再依赖浏览器或无效链接。",
+  "publishedAtUnixSeconds": 1796196339,
   "signature": ""
 }
