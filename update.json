@@ -1,12 +1,12 @@
 {
-  "schemaVersion": 1,
-  "platform": "windows",
-  "version": "2.1.0",
-  "versionCode": 2001000,
-  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
-  "sha256": "10c65bb7d7f71e701c6ebc4a33bbc58cdeac9766c8dbf14593736aac7eefc5bb",
-  "mandatory": false,
-  "releaseNotes": "修复：点击激活闪退（JsonSerializer 匿名类型在混淆后被裁剪 + 全局异常兜底）、内嵌购买页白屏（改用原生 WPF 内容）、横幅按钮文字不可见、试用按钮缺失、已绑定手机列表空白（改用直接构建卡片）、日志 7 天自动清理。",
-  "publishedAtUnixSeconds": 1796198763,
-  "signature": ""
+    "schemaVersion":  1,
+    "platform":  "windows",
+    "version":  "2.1.1",
+    "versionCode":  2001001,
+    "downloadUrl":  "https://github.com/spoilsme/bandkey/releases/download/v2.1.1/%E7%94%B5%E8%84%91%E9%92%A5%E5%8C%99%E5%AE%89%E8%A3%85%E5%8C%85-v2.1.1.exe",
+    "sha256":  "a5ba163490e954e93b2d5933bb7c47348ca5fd5c5e3e059b6ee277a7afbf8cf5",
+    "mandatory":  false,
+    "releaseNotes":  "修复：激活或开启试用成功后，授权页与概览页状态不刷新的问题。",
+    "publishedAtUnixSeconds":  1796200892,
+    "signature":  ""
 }
