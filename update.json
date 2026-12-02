@@ -4,9 +4,9 @@
   "version": "2.1.0",
   "versionCode": 2001000,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
-  "sha256": "65804d3b48b52e44b716666a85b0e1fffeaa655801ecbf8e0df35fcac80e053d",
+  "sha256": "ec2ac23870c023b79ace3adf2f3040083d5a3bb0eb80e32982941ef57fb6a36a",
   "mandatory": false,
-  "releaseNotes": "全新浅色简约界面、无滚动条、KeyGen 图形化、离线激活码。",
-  "publishedAtUnixSeconds": 1796136100,
+  "releaseNotes": "开机只启动后台服务、不弹界面；保留蓝牙/NFC/WiFi 解锁；浅色简约界面、无滚动条。",
+  "publishedAtUnixSeconds": 1796180953,
   "signature": ""
 }
