@@ -4,9 +4,9 @@
   "version": "2.1.0",
   "versionCode": 2001000,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.0/BandKey-Setup-v2.1.0.exe",
-  "sha256": "ec2ac23870c023b79ace3adf2f3040083d5a3bb0eb80e32982941ef57fb6a36a",
+  "sha256": "e65df0294e3f67900df1fbeb1ba999f9eebbb073fcc99166b2d73173364808ef",
   "mandatory": false,
-  "releaseNotes": "开机只启动后台服务、不弹界面；保留蓝牙/NFC/WiFi 解锁；浅色简约界面、无滚动条。",
-  "publishedAtUnixSeconds": 1796180953,
+  "releaseNotes": "优化界面：使用说明正常显示、四角圆角、WorkBuddy 风格清晰字体、状态卡片文字完整、侧栏左对齐。开机只启动后台服务、不弹界面。",
+  "publishedAtUnixSeconds": 1796188405,
   "signature": ""
 }
