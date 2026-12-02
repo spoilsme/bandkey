@@ -4,9 +4,9 @@
     "version":  "2.1.1",
     "versionCode":  2001001,
     "downloadUrl":  "https://github.com/spoilsme/bandkey/releases/download/v2.1.1/BandKey-Setup-v2.1.1.exe",
-    "sha256":  "a5ba163490e954e93b2d5933bb7c47348ca5fd5c5e3e059b6ee277a7afbf8cf5",
+    "sha256":  "b5cdade492eff60ea73254738e46650d1230286960a668734c13a6ee53105d9b",
     "mandatory":  false,
-    "releaseNotes":  "修复：激活或开启试用成功后，授权页与概览页状态不刷新的问题。",
-    "publishedAtUnixSeconds":  1796201040,
+    "releaseNotes":  "修复：激活或开启试用成功后，授权页与概览页状态不刷新的问题。安装界面改回 Inno Setup 标准向导。",
+    "publishedAtUnixSeconds":  1796201624,
     "signature":  ""
 }
