@@ -1,12 +1,12 @@
 {
-    "schemaVersion":  1,
-    "platform":  "windows",
-    "version":  "2.1.2",
-    "versionCode":  2001002,
-    "downloadUrl":  "https://github.com/spoilsme/bandkey/releases/download/v2.1.2/BandKey-Setup-v2.1.2.exe",
-    "sha256":  "459343f5530c6fee1b087a9b177700b4dd7e1fb0cffc82c680ddad199d426a1b",
-    "mandatory":  false,
-    "releaseNotes":  "修复：混淆导致状态枚举名被改名（Licensed-\u003ec），服务端发出的状态为乱码，授权页/概览页始终显示\"待确认\"。现改用稳定的明文状态码；同时移除\"试用与激活\"页重复的\"获取永久授权\"卡片。",
-    "publishedAtUnixSeconds":  1796204418,
-    "signature":  ""
+  "schemaVersion": 1,
+  "platform": "windows",
+  "version": "2.1.1",
+  "versionCode": 2001001,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.1/BandKey-Setup-v2.1.1.exe",
+  "sha256": "94a3b0bebf77a4700ee856b1dad3249be81d2d262a013657a8d37204a94607bb",
+  "mandatory": false,
+  "releaseNotes": "修复：重装后授权丢失（混淆删除JSON属性导致license.dat被写成{}）；电脑→手机传文件提速4倍（8MB帧+每16帧回执+4MB缓冲）；修复后台/锁屏无法接收文件。新增碰卡剪贴板同步、传输取消按钮。",
+  "publishedAtUnixSeconds": 0,
+  "signature": ""
 }
