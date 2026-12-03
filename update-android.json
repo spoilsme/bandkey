@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "version": "2.1.1",
+  "versionCode": 21001,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.1/BandKey-2.1.1.apk",
+  "sha256": "5fed28ef0daf7d37e2c9555c7e7d743338a8f4feeb6e3719165938ddde04345b",
+  "mandatory": false,
+  "releaseNotes": "修复：检查更新改为清单与 Release 双通道，清单缺失时不再报「检查失败」；电脑端检查更新按钮常驻侧栏，发现新版本弹窗通知。",
+  "publishedAtUnixSeconds": 1796284469,
+  "signature": ""
+}
