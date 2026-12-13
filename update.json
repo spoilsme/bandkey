@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "version": "2.1.1",
-  "versionCode": 2001001,
-  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.1/BandKey-Setup-v2.1.1.exe",
-  "sha256": "94a3b0bebf77a4700ee856b1dad3249be81d2d262a013657a8d37204a94607bb",
+  "version": "2.1.2",
+  "versionCode": 2001002,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.2/BandKey-Setup-v2.1.2.exe",
+  "sha256": "8f748bed1bbca08cb4c8e3879213c3f99ec928451d6fe49ec68c744ccf9b2c13",
   "mandatory": false,
-  "releaseNotes": "修复：重装后授权丢失（混淆删除JSON属性导致license.dat被写成{}）；电脑→手机传文件提速4倍（8MB帧+每16帧回执+4MB缓冲）；修复后台/锁屏无法接收文件。新增碰卡剪贴板同步、传输取消按钮。",
-  "publishedAtUnixSeconds": 0,
+  "releaseNotes": "电脑端托盘改为紧凑卡片界面；修复电脑未锁屏时碰卡复制/传文件误弹「登录界面尚未就绪」。",
+  "publishedAtUnixSeconds": 1797146513,
   "signature": ""
 }
