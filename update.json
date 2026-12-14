@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "version": "2.1.2",
-  "versionCode": 2001002,
-  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.2/BandKey-Setup-v2.1.2.exe",
-  "sha256": "8f748bed1bbca08cb4c8e3879213c3f99ec928451d6fe49ec68c744ccf9b2c13",
+  "version": "2.1.3",
+  "versionCode": 2001003,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.3/BandKey-Setup-v2.1.3.exe",
+  "sha256": "55d794446758013779cb9a5a6332ebe5e0b478476f55a318ea75e7e8d36a37c1",
   "mandatory": false,
-  "releaseNotes": "电脑端托盘改为紧凑卡片界面；修复电脑未锁屏时碰卡复制/传文件误弹「登录界面尚未就绪」。",
-  "publishedAtUnixSeconds": 1797146513,
+  "releaseNotes": "修复部分 Win11 上后台服务因 .NET 版本错位无法启动、升级安装文件被占用、服务运行但界面卡在检查中；服务改为自带运行时；托盘改事件驱动、机器码算法抽取共享库、防火墙查询后台刷新，更省电流畅。建议所有 2.1.2 用户升级。",
+  "publishedAtUnixSeconds": 1797244198,
   "signature": ""
 }
