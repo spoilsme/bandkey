@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "platform": "android",
-  "version": "2.1.2",
-  "versionCode": 21002,
-  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.2/BandKey-2.1.2.apk",
-  "sha256": "6b4cc3b69f7db616360941fa1f23bd74e2f87ef2a90e0061bc749537a7842562",
+  "version": "2.1.3",
+  "versionCode": 21003,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.3/BandKey-2.1.3.apk",
+  "sha256": "741684445735113950f4f882d1a2833e3280a19806f86378b58c6fa6347e2d0d",
   "mandatory": false,
-  "releaseNotes": "优化首页与设置页布局：移除顶部状态文案与解锁按钮、删除设置页简介卡片，修复元素重叠；统一配色，无新增常驻耗电逻辑。",
-  "publishedAtUnixSeconds": 1797146513,
+  "releaseNotes": "清理已废弃的通知栏图标资源；版本号统一 2.1.3。",
+  "publishedAtUnixSeconds": 1797244198,
   "signature": ""
 }
