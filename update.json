@@ -4,9 +4,9 @@
   "version": "2.1.4",
   "versionCode": 2001004,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.4/BandKey-Setup-v2.1.4.exe",
-  "sha256": "8b144fadcc63dd9cdff3af27c6518dc4a2bc278588c715a818cfa9690faac6bc",
+  "sha256": "2c314aac694f81c7212817fedea462660902bca9a340a75cc1466be5df27c2a6",
   "mandatory": false,
-  "releaseNotes": "托盘菜单精简为打开设置/传文件/启动后台服务/退出；WPF 320×360 紧凑小窗、去白边统一图标、多账户与登录密码融合、设置页去重、配对码六格、检查更新弹窗修复。版本号升至 2.1.4。",
+  "releaseNotes": "托盘菜单精简为打开设置/传文件/启动后台服务/退出；WPF 320×360 紧凑小窗、去白边统一图标、多账户与登录密码融合、设置页去重、配对码六格、检查更新弹窗修复。版本号升至 2.1.4。 修复覆盖安装时后台服务占用文件导致的错误 5 拒绝访问（安装前自动停止服务）。",
   "publishedAtUnixSeconds": 1798697441,
   "signature": ""
 }
