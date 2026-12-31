@@ -4,7 +4,7 @@
   "version": "2.1.4",
   "versionCode": 21004,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.4/BandKey-2.1.4.apk",
-  "sha256": "08719e1f7fd93351c516ba1800dc381737aeb2cf3f3b777fc3a89dc17c1f1142",
+  "sha256": "b4e251a0989fbe912a8b7d90a14096c09f5248915183add5d090252ad5859302",
   "mandatory": false,
   "releaseNotes": "删除底部导航栏，主页重排并上新解锁圆环动画；纯色多巴胺配色；电脑列表在线绿/离线红与真实状态；7 天解锁记录；修复已解锁误判失败、配对键盘、收款码显示与更新弹窗居中。",
   "publishedAtUnixSeconds": 1798697441,
