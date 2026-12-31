@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "platform": "android",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "versionCode": 21004,
   "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.4/BandKey-2.1.4.apk",
   "sha256": "b4e251a0989fbe912a8b7d90a14096c09f5248915183add5d090252ad5859302",
