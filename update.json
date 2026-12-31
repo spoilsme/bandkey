@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "version": "2.1.3",
-  "versionCode": 2001003,
-  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.3/BandKey-Setup-v2.1.3.exe",
-  "sha256": "55d794446758013779cb9a5a6332ebe5e0b478476f55a318ea75e7e8d36a37c1",
+  "version": "2.1.4",
+  "versionCode": 2001004,
+  "downloadUrl": "https://github.com/spoilsme/bandkey/releases/download/v2.1.4/BandKey-Setup-v2.1.4.exe",
+  "sha256": "ca64481129ed4de25239df0a12d3998cba0b2ae8e22165898696b53fb4e39acf",
   "mandatory": false,
-  "releaseNotes": "修复部分 Win11 上后台服务因 .NET 版本错位无法启动、升级安装文件被占用、服务运行但界面卡在检查中；服务改为自带运行时；托盘改事件驱动、机器码算法抽取共享库、防火墙查询后台刷新，更省电流畅。建议所有 2.1.2 用户升级。",
-  "publishedAtUnixSeconds": 1797244198,
+  "releaseNotes": "托盘菜单精简为打开设置/传文件/启动后台服务/退出；WPF 320×360 紧凑小窗、去白边统一图标、多账户与登录密码融合、设置页去重、配对码六格、检查更新弹窗修复。版本号升至 2.1.4。",
+  "publishedAtUnixSeconds": 1798697441,
   "signature": ""
 }
